@@ -68,7 +68,11 @@ Changes to the final project made during class are as follows:
 - RigidBody Component was added to Player GameObject
 
 The game-plan drawing that my table made can be found at the following link: https://docs.google.com/drawings/d/1FSY8yKzX0wDGC6D6kpoGuSic1ZzZS4_EXrOwKfsYx8c/edit?usp=sharing
-- Nobody was assigned to a particular section as we all worked collaboratively on the document, so I'm afraid I can't clarify what particular section of this I worked on. 
+- Nobody was assigned to a particular section as we all worked collaboratively on the document, so I'm afraid I can't clarify what particular section of this I worked on.
+
+### W10
+The modification to account for the rarity enum in our diagram breadown can be found at the following link: https://docs.google.com/drawings/d/1FSY8yKzX0wDGC6D6kpoGuSic1ZzZS4_EXrOwKfsYx8c/edit?usp=sharing
+- This is the same link as last time, there has just been some changes to describe how the enum works into the system.
 
 ## Open-Source Assets
 ### W1
