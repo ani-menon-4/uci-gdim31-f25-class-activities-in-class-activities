@@ -74,6 +74,13 @@ The game-plan drawing that my table made can be found at the following link: htt
 The modification to account for the rarity enum in our diagram breadown can be found at the following link: https://docs.google.com/drawings/d/1FSY8yKzX0wDGC6D6kpoGuSic1ZzZS4_EXrOwKfsYx8c/edit?usp=sharing
 - This is the same link as last time, there has just been some changes to describe how the enum works into the system.
 
+Changes to the final project made during class are as follows:
+- Implemented explosion SFX/VFX for NPC when making colliding with something after it is ejected from the Katamari
+- Background music added and looping
+- GameOverUI displays correct total score according to how rarity should be factored into calculations
+
+I believe that I have achieved the requirements for Milestone 2 already, as some features of Milestone 2 had been implemented in the check-in build, but I will double-check to see if I meet requirements. After this, the terrain needs to be actually built and properly decorated.
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
